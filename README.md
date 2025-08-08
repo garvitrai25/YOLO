@@ -47,3 +47,4 @@ python3 yolo_detection.py
 - Microphone
 - Speaker
 - Processing unit (Raspberry Pi Zero 2 W recommended)
+# YOLO
